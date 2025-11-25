@@ -1,0 +1,275 @@
+:root {
+  --accent: #00d4ff;
+  --accent-2: #0077b6;
+  --text: #0b1b24;
+  --muted: #6c757d;
+  --card-bg: rgba(255, 255, 255, 0.9);
+  --shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  --radius: 14px;
+  --transition: 0.25s ease;
+}
+
+/* ===== Animated Background ===== */
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  height: 100%;
+  font-family: "Inter", "Segoe UI", Roboto, sans-serif;
+  background: linear-gradient(120deg, #e7faff, #f5fdff, #e4f3ff);
+  background-size: 300% 300%;
+  animation: bgFlow 16s ease infinite;
+  color: var(--text);
+}
+
+@keyframes bgFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Floating subtle glow particles */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background-image:
+    radial-gradient(rgba(0, 212, 255, 0.25) 1px, transparent 1px),
+    radial-gradient(rgba(0, 119, 182, 0.15) 1px, transparent 1px);
+  background-size: 100px 100px, 160px 160px;
+  animation: floatDots 90s linear infinite;
+  opacity: 0.25;
+}
+
+@keyframes floatDots {
+  0% { background-position: 0 0, 0 0; }
+  100% { background-position: 1000px 800px, -1000px 1000px; }
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 64px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 60px;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(14px) saturate(160%);
+  -webkit-backdrop-filter: blur(14px) saturate(160%);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  z-index: 100;
+  overflow: hidden;
+}
+
+.nav-brand {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--accent-2);
+  position: relative;
+  letter-spacing: 0.5px;
+}
+
+.nav-brand::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  animation: underlineSlide 4s ease-in-out infinite;
+  opacity: 0.7;
+}
+
+@keyframes underlineSlide {
+  0%, 100% { transform: scaleX(0); transform-origin: left; }
+  50% { transform: scaleX(1); transform-origin: right; }
+}
+
+/* Logout button */
+.logout-btn {
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  border: none;
+  color: #fff;
+  padding: 8px 18px;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition);
+  box-shadow: 0 4px 14px rgba(0, 119, 182, 0.25);
+}
+
+.logout-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 119, 182, 0.3);
+}
+
+/* Navbar glow that follows mouse */
+.nav-glow {
+  position: absolute;
+  top: -100px;
+  left: 50%;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(0, 212, 255, 0.3), transparent 70%);
+  transform: translateX(-50%);
+  filter: blur(80px);
+  z-index: -1;
+  pointer-events: none;
+  transition: all 0.4s ease;
+}
+
+/* ===== MAIN LAYOUT ===== */
+.app-container {
+  padding: 120px 60px 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ===== HEADER SECTION ===== */
+.header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.header h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--accent-2);
+}
+
+.header .small {
+  font-size: 15px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+/* ===== CARD ===== */
+.card {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  padding: 20px 24px;
+  margin-bottom: 28px;
+  transition: all var(--transition);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+  color: var(--accent);
+  border-left: 4px solid var(--accent);
+  padding-left: 10px;
+  margin-bottom: 16px;
+}
+
+/* ===== TICKET BOXES ===== */
+.ticket {
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  border-radius: 12px;
+  padding: 16px 18px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.04);
+  margin-bottom: 12px;
+  transition: all 0.25s ease;
+}
+
+.ticket:hover {
+  transform: translateY(-3px);
+  background: #f7fcff;
+}
+
+.ticket-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.ticket-meta {
+  text-align: right;
+}
+
+/* ===== STATUS TAGS ===== */
+.status-tag {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+  margin-bottom: 6px;
+}
+
+.status-open {
+  background: #e7f5ff;
+  color: #1c7ed6;
+}
+
+.status-inprogress {
+  background: #fff3bf;
+  color: #d9480f;
+}
+
+.status-resolved {
+  background: #d3f9d8;
+  color: #2b8a3e;
+}
+
+.status-closed {
+  background: #f8d7da;
+  color: #c92a2a;
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  font-weight: 600;
+  padding: 8px 16px;
+  margin-right: 6px;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.btn:hover {
+  box-shadow: 0 8px 20px rgba(0, 119, 182, 0.3);
+  transform: translateY(-2px);
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ===== SMALL TEXT ===== */
+.small {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0 20px;
+  }
+  .app-container {
+    padding: 100px 20px 40px;
+  }
+  .nav-brand {
+    font-size: 18px;
+  }
+  .header h2 {
+    font-size: 22px;
+  }
+}

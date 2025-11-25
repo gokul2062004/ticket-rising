@@ -1,0 +1,37 @@
+/* src/styles/sidebar.css */
+.sf-sidebar {
+  width: 220px;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #111316 0%, #1b1d1f 100%);
+  padding: 18px 12px;
+  box-shadow: 2px 0 8px rgba(0,0,0,0.6);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  color: #eee;
+}
+.sf-brand { display:flex; gap:10px; align-items:center; margin-bottom:6px; }
+.sf-logo {
+  background:#f6b219; color:#222; width:40px; height:40px; border-radius:8px;
+  display:flex; align-items:center; justify-content:center; font-weight:700;
+}
+.sf-title { font-weight:700; font-size:14px; }
+.sf-nav { display:flex; flex-direction:column; gap:8px; margin-top:8px; }
+.sf-nav-item {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.06);
+  color: #ddd;
+  padding: 10px 12px;
+  border-radius:10px;
+  text-align:left;
+  cursor:pointer;
+}
+.sf-nav-item:hover { background: rgba(255,255,255,0.02); }
+.sf-footer { margin-top: auto; }
+.sf-user { display:flex; gap:8px; align-items:center; }
+.sf-avatar {
+  background: #4d4d4d; color:#fff; width:36px; height:36px; border-radius:50%;
+  display:flex; align-items:center; justify-content:center; font-weight:700;
+}
+.sf-user-name { font-size:13px; font-weight:600; }
+.sf-user-role { font-size:11px; color:#bdbdbd; }

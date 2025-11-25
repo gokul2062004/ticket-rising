@@ -1,0 +1,505 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\obj\\Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CustomerSupportBackend\\obj\\Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\obj\\Debug\\net8.0\\CustomerSupportBackend.AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CustomerSupportBackend\\obj\\Debug\\net8.0\\CustomerSupportBackend.AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|c:\\users\\gokul\\source\\repos\\customersupportbackend\\customersupportbackend\\customersupportbackend.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|solutionrelative:customersupportbackend\\customersupportbackend.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|c:\\users\\gokul\\source\\repos\\customersupportbackend\\customersupportbackend\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|solutionrelative:customersupportbackend\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|c:\\users\\gokul\\source\\repos\\customersupportbackend\\customersupportbackend\\controllers\\ticketscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|solutionrelative:customersupportbackend\\controllers\\ticketscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|c:\\users\\gokul\\source\\repos\\customersupportbackend\\customersupportbackend\\controllers\\commentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|solutionrelative:customersupportbackend\\controllers\\commentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|c:\\users\\gokul\\source\\repos\\customersupportbackend\\customersupportbackend\\data\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|solutionrelative:customersupportbackend\\data\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|c:\\users\\gokul\\source\\repos\\customersupportbackend\\customersupportbackend\\dtos\\ticketdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|solutionrelative:customersupportbackend\\dtos\\ticketdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|c:\\users\\gokul\\source\\repos\\customersupportbackend\\customersupportbackend\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|solutionrelative:customersupportbackend\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|c:\\users\\gokul\\source\\repos\\customersupportbackend\\customersupportbackend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|solutionrelative:customersupportbackend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|c:\\users\\gokul\\source\\repos\\customersupportbackend\\customersupportbackend\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|solutionrelative:customersupportbackend\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|c:\\users\\gokul\\source\\repos\\customersupportbackend\\customersupportbackend\\services\\ticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|solutionrelative:customersupportbackend\\services\\ticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|c:\\users\\gokul\\source\\repos\\customersupportbackend\\customersupportbackend\\middleware\\isactivemiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|solutionrelative:customersupportbackend\\middleware\\isactivemiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|c:\\users\\gokul\\source\\repos\\customersupportbackend\\customersupportbackend\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|solutionrelative:customersupportbackend\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|c:\\users\\gokul\\source\\repos\\customersupportbackend\\customersupportbackend\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|solutionrelative:customersupportbackend\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|c:\\users\\gokul\\source\\repos\\customersupportbackend\\customersupportbackend\\services\\iticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|solutionrelative:customersupportbackend\\services\\iticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|c:\\users\\gokul\\source\\repos\\customersupportbackend\\customersupportbackend\\helpers\\jwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|solutionrelative:customersupportbackend\\helpers\\jwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|c:\\users\\gokul\\source\\repos\\customersupportbackend\\customersupportbackend\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|solutionrelative:customersupportbackend\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|c:\\users\\gokul\\source\\repos\\customersupportbackend\\customersupportbackend\\models\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|solutionrelative:customersupportbackend\\models\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|c:\\users\\gokul\\source\\repos\\customersupportbackend\\customersupportbackend\\models\\fileattachment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|solutionrelative:customersupportbackend\\models\\fileattachment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|c:\\users\\gokul\\source\\repos\\customersupportbackend\\customersupportbackend\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|solutionrelative:customersupportbackend\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|c:\\users\\gokul\\source\\repos\\customersupportbackend\\customersupportbackend\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|solutionrelative:customersupportbackend\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|c:\\users\\gokul\\source\\repos\\customersupportbackend\\customersupportbackend\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|solutionrelative:customersupportbackend\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|c:\\users\\gokul\\source\\repos\\customersupportbackend\\customersupportbackend\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|solutionrelative:customersupportbackend\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|c:\\users\\gokul\\source\\repos\\customersupportbackend\\customersupportbackend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|solutionrelative:customersupportbackend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Migrations\\20251030193359_FixCascadeDeleteIssue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CustomerSupportBackend\\Migrations\\20251030193359_FixCascadeDeleteIssue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Migrations\\20251030193038_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CustomerSupportBackend\\Migrations\\20251030193038_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|c:\\users\\gokul\\source\\repos\\customersupportbackend\\customersupportbackend\\customersupportbackend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{52CD1028-0125-4029-8FAE-A0718F77DDA5}|CustomerSupportBackend\\CustomerSupportBackend.csproj|solutionrelative:customersupportbackend\\customersupportbackend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\CustomerSupportBackend.Tests\\CustomerSupportBackend.Tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CustomerSupportBackend\\CustomerSupportBackend.Tests\\CustomerSupportBackend.Tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\CustomerSupportBackend.Tests\\obj\\CustomerSupportBackend.Tests.csproj.nuget.dgspec.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CustomerSupportBackend\\CustomerSupportBackend.Tests\\obj\\CustomerSupportBackend.Tests.csproj.nuget.dgspec.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+              "DocumentMoniker": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\obj\\Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+              "RelativeDocumentMoniker": "CustomerSupportBackend\\obj\\Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+              "ToolTip": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\obj\\Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+              "RelativeToolTip": "CustomerSupportBackend\\obj\\Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T10:27:11.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomerSupportBackend.AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\obj\\Debug\\net8.0\\CustomerSupportBackend.AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "CustomerSupportBackend\\obj\\Debug\\net8.0\\CustomerSupportBackend.AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\obj\\Debug\\net8.0\\CustomerSupportBackend.AssemblyInfo.cs",
+              "RelativeToolTip": "CustomerSupportBackend\\obj\\Debug\\net8.0\\CustomerSupportBackend.AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T10:27:07.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CustomerSupportBackend.Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\CustomerSupportBackend.Tests\\CustomerSupportBackend.Tests.csproj",
+              "RelativeDocumentMoniker": "CustomerSupportBackend\\CustomerSupportBackend.Tests\\CustomerSupportBackend.Tests.csproj",
+              "ToolTip": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\CustomerSupportBackend.Tests\\CustomerSupportBackend.Tests.csproj",
+              "RelativeToolTip": "CustomerSupportBackend\\CustomerSupportBackend.Tests\\CustomerSupportBackend.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-31T10:20:18.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CustomerSupportBackend.Tests.csproj.nuget.dgspec.json",
+              "DocumentMoniker": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\CustomerSupportBackend.Tests\\obj\\CustomerSupportBackend.Tests.csproj.nuget.dgspec.json",
+              "RelativeDocumentMoniker": "CustomerSupportBackend\\CustomerSupportBackend.Tests\\obj\\CustomerSupportBackend.Tests.csproj.nuget.dgspec.json",
+              "ToolTip": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\CustomerSupportBackend.Tests\\obj\\CustomerSupportBackend.Tests.csproj.nuget.dgspec.json",
+              "RelativeToolTip": "CustomerSupportBackend\\CustomerSupportBackend.Tests\\obj\\CustomerSupportBackend.Tests.csproj.nuget.dgspec.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-31T10:17:15.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\CustomerSupportBackend.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "CustomerSupportBackend\\CustomerSupportBackend.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\CustomerSupportBackend.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "CustomerSupportBackend\\CustomerSupportBackend.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T10:11:50.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TicketService.cs",
+              "DocumentMoniker": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Services\\TicketService.cs",
+              "RelativeDocumentMoniker": "CustomerSupportBackend\\Services\\TicketService.cs",
+              "ToolTip": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Services\\TicketService.cs",
+              "RelativeToolTip": "CustomerSupportBackend\\Services\\TicketService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:17:33.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IsActiveMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Middleware\\IsActiveMiddleware.cs",
+              "RelativeDocumentMoniker": "CustomerSupportBackend\\Middleware\\IsActiveMiddleware.cs",
+              "ToolTip": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Middleware\\IsActiveMiddleware.cs",
+              "RelativeToolTip": "CustomerSupportBackend\\Middleware\\IsActiveMiddleware.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:18:30.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "CustomerSupportBackend\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "CustomerSupportBackend\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:19:06.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TicketsController.cs",
+              "DocumentMoniker": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Controllers\\TicketsController.cs",
+              "RelativeDocumentMoniker": "CustomerSupportBackend\\Controllers\\TicketsController.cs",
+              "ToolTip": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Controllers\\TicketsController.cs",
+              "RelativeToolTip": "CustomerSupportBackend\\Controllers\\TicketsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:19:38.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "CustomerSupportBackend\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "CustomerSupportBackend\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAxwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:19:23.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CommentsController.cs",
+              "DocumentMoniker": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Controllers\\CommentsController.cs",
+              "RelativeDocumentMoniker": "CustomerSupportBackend\\Controllers\\CommentsController.cs",
+              "ToolTip": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Controllers\\CommentsController.cs",
+              "RelativeToolTip": "CustomerSupportBackend\\Controllers\\CommentsController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:20:12.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CustomerSupportBackend\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "CustomerSupportBackend\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAADwvykAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:09:56.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "JwtHelper.cs",
+              "DocumentMoniker": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Helpers\\JwtHelper.cs",
+              "RelativeDocumentMoniker": "CustomerSupportBackend\\Helpers\\JwtHelper.cs",
+              "ToolTip": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Helpers\\JwtHelper.cs",
+              "RelativeToolTip": "CustomerSupportBackend\\Helpers\\JwtHelper.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:15:48.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TicketDtos.cs",
+              "DocumentMoniker": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\DTOs\\TicketDtos.cs",
+              "RelativeDocumentMoniker": "CustomerSupportBackend\\DTOs\\TicketDtos.cs",
+              "ToolTip": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\DTOs\\TicketDtos.cs",
+              "RelativeToolTip": "CustomerSupportBackend\\DTOs\\TicketDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:19:59.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AuthDtos.cs",
+              "DocumentMoniker": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\DTOs\\AuthDtos.cs",
+              "RelativeDocumentMoniker": "CustomerSupportBackend\\DTOs\\AuthDtos.cs",
+              "ToolTip": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\DTOs\\AuthDtos.cs",
+              "RelativeToolTip": "CustomerSupportBackend\\DTOs\\AuthDtos.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:15:02.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DataSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Data\\DataSeeder.cs",
+              "RelativeDocumentMoniker": "CustomerSupportBackend\\Data\\DataSeeder.cs",
+              "ToolTip": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Data\\DataSeeder.cs",
+              "RelativeToolTip": "CustomerSupportBackend\\Data\\DataSeeder.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:10:11.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Program.cs",
+              "RelativeDocumentMoniker": "CustomerSupportBackend\\Program.cs",
+              "ToolTip": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Program.cs",
+              "RelativeToolTip": "CustomerSupportBackend\\Program.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAADwv2cAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:09:24.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ITicketService.cs",
+              "DocumentMoniker": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Services\\ITicketService.cs",
+              "RelativeDocumentMoniker": "CustomerSupportBackend\\Services\\ITicketService.cs",
+              "ToolTip": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Services\\ITicketService.cs",
+              "RelativeToolTip": "CustomerSupportBackend\\Services\\ITicketService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:17:12.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "CustomerSupportBackend\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Services\\AuthService.cs",
+              "RelativeToolTip": "CustomerSupportBackend\\Services\\AuthService.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:16:48.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "CustomerSupportBackend\\Services\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Services\\IAuthService.cs",
+              "RelativeToolTip": "CustomerSupportBackend\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:16:33.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AuditLog.cs",
+              "DocumentMoniker": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Models\\AuditLog.cs",
+              "RelativeDocumentMoniker": "CustomerSupportBackend\\Models\\AuditLog.cs",
+              "ToolTip": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Models\\AuditLog.cs",
+              "RelativeToolTip": "CustomerSupportBackend\\Models\\AuditLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:11:51.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FileAttachment.cs",
+              "DocumentMoniker": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Models\\FileAttachment.cs",
+              "RelativeDocumentMoniker": "CustomerSupportBackend\\Models\\FileAttachment.cs",
+              "ToolTip": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Models\\FileAttachment.cs",
+              "RelativeToolTip": "CustomerSupportBackend\\Models\\FileAttachment.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:11:37.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Comment.cs",
+              "DocumentMoniker": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Models\\Comment.cs",
+              "RelativeDocumentMoniker": "CustomerSupportBackend\\Models\\Comment.cs",
+              "ToolTip": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Models\\Comment.cs",
+              "RelativeToolTip": "CustomerSupportBackend\\Models\\Comment.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:11:21.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Models\\Ticket.cs",
+              "RelativeDocumentMoniker": "CustomerSupportBackend\\Models\\Ticket.cs",
+              "ToolTip": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Models\\Ticket.cs",
+              "RelativeToolTip": "CustomerSupportBackend\\Models\\Ticket.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA7wBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:11:06.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Models\\User.cs",
+              "RelativeDocumentMoniker": "CustomerSupportBackend\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Models\\User.cs",
+              "RelativeToolTip": "CustomerSupportBackend\\Models\\User.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:10:50.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Models\\Enums.cs",
+              "RelativeDocumentMoniker": "CustomerSupportBackend\\Models\\Enums.cs",
+              "ToolTip": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Models\\Enums.cs",
+              "RelativeToolTip": "CustomerSupportBackend\\Models\\Enums.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:10:38.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\appsettings.json",
+              "RelativeDocumentMoniker": "CustomerSupportBackend\\appsettings.json",
+              "ToolTip": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\appsettings.json",
+              "RelativeToolTip": "CustomerSupportBackend\\appsettings.json",
+              "ViewState": "AgIAAAEAAAAAAAAAAADwvxIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-30T19:09:30.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20251030193359_FixCascadeDeleteIssue.cs",
+              "DocumentMoniker": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Migrations\\20251030193359_FixCascadeDeleteIssue.cs",
+              "RelativeDocumentMoniker": "CustomerSupportBackend\\Migrations\\20251030193359_FixCascadeDeleteIssue.cs",
+              "ToolTip": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Migrations\\20251030193359_FixCascadeDeleteIssue.cs",
+              "RelativeToolTip": "CustomerSupportBackend\\Migrations\\20251030193359_FixCascadeDeleteIssue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:33:59.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "20251030193038_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Migrations\\20251030193038_InitialCreate.cs",
+              "RelativeDocumentMoniker": "CustomerSupportBackend\\Migrations\\20251030193038_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\Migrations\\20251030193038_InitialCreate.cs",
+              "RelativeToolTip": "CustomerSupportBackend\\Migrations\\20251030193038_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:30:38.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CustomerSupportBackend.csproj",
+              "DocumentMoniker": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\CustomerSupportBackend.csproj",
+              "RelativeDocumentMoniker": "CustomerSupportBackend\\CustomerSupportBackend.csproj",
+              "ToolTip": "C:\\Users\\gokul\\source\\repos\\CustomerSupportBackend\\CustomerSupportBackend\\CustomerSupportBackend.csproj",
+              "RelativeToolTip": "CustomerSupportBackend\\CustomerSupportBackend.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-30T19:25:13.521Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

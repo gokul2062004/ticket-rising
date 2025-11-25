@@ -1,0 +1,368 @@
+/* landing.css - SupportFlow landing page */
+
+/* Root layout: sidebar (from Sidebar component) + main content */
+.landing-root {
+  display: flex;
+  min-height: 100vh;
+  font-family: Inter, system-ui, Arial, sans-serif;
+  color: #e6e6e6;
+  background: #0f1112; /* safe fallback if main background doesn't cover */
+}
+
+/* Main content area beside the sidebar */
+.landing-main {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(circle at 20% 20%, #2b2d2e 0%, #1e1f21 60%, #141617 100%);
+  padding: 40px 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Subtle textured/right-side glow */
+.animated-bg::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 50%;
+  height: 100%;
+  background: radial-gradient(circle at 80% 40%, rgba(58,160,255,0.12), transparent 70%);
+  animation: waveGlow 6s ease-in-out infinite alternate;
+  z-index: 0;
+}
+
+@keyframes waveGlow {
+  0% { opacity: 0.4; transform: scale(1); }
+  100% { opacity: 0.8; transform: scale(1.08); }
+}
+
+/* Centered content area (two-column hero) */
+.landing-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  height: 72vh;
+}
+
+/* Left column (text/brand) */
+.hero-left {
+  flex: 1;
+  max-width: 560px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  z-index: 2;
+}
+
+/* Brand row */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* Badge */
+.brand-badge {
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #ffb347 0%, #ffcc33 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #111;
+  font-weight: 800;
+  font-size: 20px;
+  box-shadow: 0 8px 25px rgba(255,204,51,0.18);
+  flex-shrink: 0;
+}
+
+/* Brand text wrapper (prevents vertical text) */
+.brand-text { 
+  display: block;
+}
+
+/* Main title with gradient text */
+.brand-title {
+  margin: 0;
+  font-size: 36px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  background: linear-gradient(90deg,#00d4ff,#0074ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  /* fallback */
+  color: #dff7ff;
+}
+
+/* Subtext under title */
+.brand-sub {
+  margin: 2px 0 0;
+  color: #cfcfcf;
+  font-size: 13px;
+}
+
+/* Description paragraph */
+.hero-desc {
+  font-size: 15px;
+  color: #ced6d8;
+  line-height: 1.7;
+  max-width: 520px;
+  margin-top: 6px;
+}
+
+/* Buttons row */
+.hero-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+/* Generic button */
+.btn {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.04);
+  color: #eaeaea;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 14px;
+  transition: transform .12s ease, box-shadow .12s ease, opacity .12s ease;
+}
+.btn:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(0,0,0,0.45); }
+
+/* Primary button */
+.btn.primary {
+  background: linear-gradient(90deg,#5ddcff,#3aa0ff);
+  color: #072338;
+  border: none;
+}
+
+/* Ghost style */
+.btn.ghost {
+  background: transparent;
+  border: 1px dashed rgba(255,255,255,0.07);
+}
+
+/* Tiny variant for footer */
+.btn.tiny {
+  padding: 6px 10px;
+  font-size: 13px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+/* Right column with animated orbs */
+.hero-right {
+  flex: 1;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 360px;
+  min-width: 360px;
+}
+
+/* big blurred glow base */
+.glow-circle {
+  position: absolute;
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 40% 40%, rgba(100,180,255,0.45), rgba(30,50,100,0.12), transparent 70%);
+  filter: blur(24px);
+  animation: pulseGlow 5s ease-in-out infinite alternate;
+  z-index: 1;
+}
+@keyframes pulseGlow {
+  0% { transform: scale(0.96); opacity: 0.7; }
+  100% { transform: scale(1.06); opacity: 1; }
+}
+
+/* Floating colored shapes (orbs) */
+.animated-shapes .shape {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.95;
+  filter: blur(1px);
+  box-shadow: 0 18px 60px rgba(0,0,0,0.45);
+  animation: float 6s ease-in-out infinite alternate;
+  z-index: 2;
+}
+
+/* Individual orbs positions & sizes */
+.shape.s1 { width: 80px; height: 80px; background: #29c9ff; top: 28%; left: 36%; animation-delay: 0s; }
+.shape.s2 { width: 110px; height: 110px; background: #118bff; top: 46%; right: 12%; animation-delay: 1.2s; }
+.shape.s3 { width: 60px; height: 60px; background: #21c16a; bottom: 12%; left: 58%; animation-delay: 2.6s; }
+
+@keyframes float {
+  0% { transform: translateY(0px) rotate(0deg); opacity: 0.85; }
+  100% { transform: translateY(-22px) rotate(8deg); opacity: 1; }
+}
+
+/* Footer at bottom of main content */
+.landing-footer {
+  position: relative;
+  z-index: 3;
+  color: #b9b9b9;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 36px;
+  font-size: 14px;
+  width: 100%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Ensure footer buttons look subtle */
+.landing-footer .btn {
+  background: transparent;
+  border: none;
+  color: #bfc8ca;
+  padding: 6px 8px;
+}
+.landing-footer .btn.tiny:hover { text-decoration: underline; transform: none; box-shadow: none; }
+
+/* Responsive behavior */
+@media (max-width: 1000px) {
+  .landing-content {
+    height: auto;
+    padding: 40px 20px;
+  }
+  .hero-right { display: none; } /* hide animated orbs on smaller screens */
+  .landing-main { padding: 30px 20px; }
+  .brand-title { font-size: 32px; }
+}
+
+@media (max-width: 520px) {
+  .brand-badge { width: 50px; height: 50px; font-size: 16px; }
+  .brand-title { font-size: 26px; }
+  .hero-desc { font-size: 14px; }
+  .hero-buttons { flex-direction: column; align-items: stretch; }
+  .btn { width: 100%; text-align: center; }
+}
+/* === FORCE HORIZONTAL BRAND (debug / override) === */
+.landing-root .brand,
+.landing-root .brand-text,
+.landing-root .brand-title,
+.landing-root .brand * {
+  writing-mode: horizontal-tb !important;
+  transform: none !important;
+  -webkit-transform: none !important;
+  display: block !important;
+  text-orientation: mixed !important;
+  text-align: left !important;
+  white-space: normal !important;
+  line-height: 1.05 !important;
+}
+
+/* If something is using rotate on a parent, try this too */
+.landing-root .brand,
+.landing-root .brand > * {
+  rotate: 0deg !important;
+  -webkit-rotate: 0deg !important;
+}
+
+/* LAST RESORT: only while debugging — reset writing-mode/transform on everything inside landing-root
+   (remove this block after you confirm the problem is fixed) */
+.landing-root * {
+  writing-mode: horizontal-tb !important;
+  transform: none !important;
+}
+/* === FIX brand alignment === */
+.brand {
+  display: flex;
+  align-items: center; /* ensures vertical centering */
+  gap: 16px; /* balanced space between icon and text */
+}
+
+/* Make the badge visually centered */
+.brand-badge {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #ffb347, #ffcc33);
+  box-shadow: 0 6px 18px rgba(255, 204, 51, 0.25);
+  transform: translateY(2px); /* lift a little to center visually */
+}
+
+/* Keep the text block tightly aligned */
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  line-height: 1.1;
+}
+
+.brand-title {
+  margin: 0;
+  font-size: 34px;
+  font-weight: 800;
+  background: linear-gradient(90deg, #00d4ff, #0074ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.brand-sub {
+  margin: 0;
+  font-size: 13px;
+  color: #cfd7da;
+}
+/* === FIX brand alignment === */
+.brand {
+  display: flex;
+  align-items: center; /* ensures vertical centering */
+  gap: 16px; /* balanced space between icon and text */
+}
+
+/* Make the badge visually centered */
+.brand-badge {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #ffb347, #ffcc33);
+  box-shadow: 0 6px 18px rgba(255, 204, 51, 0.25);
+  transform: translateY(2px); /* lift a little to center visually */
+}
+
+/* Keep the text block tightly aligned */
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  line-height: 1.1;
+}
+
+.brand-title {
+  margin: 0;
+  font-size: 34px;
+  font-weight: 800;
+  background: linear-gradient(90deg, #00d4ff, #0074ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.brand-sub {
+  margin: 0;
+  font-size: 13px;
+  color: #cfd7da;
+}
